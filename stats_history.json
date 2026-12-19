@@ -3994,9 +3994,9 @@
       "date": "2026-12-19",
       "repos": {
         "deepseek-ai/3FS": {
-          "forks": 1210,
+          "forks": 1216,
           "pushed_at": "2026-12-18T15:43:30Z",
-          "stars": 10809
+          "stars": 10850
         },
         "deepseek-ai/DeepEP": {
           "forks": 1583,
@@ -4011,22 +4011,22 @@
         "deepseek-ai/DeepGEMM": {
           "forks": 1611,
           "pushed_at": "2026-11-26T09:25:25Z",
-          "stars": 9289
+          "stars": 9290
         },
         "deepseek-ai/DeepGEMM-Ascend": {
-          "forks": 140,
+          "forks": 141,
           "pushed_at": "2026-11-26T08:38:54Z",
           "stars": 690
         },
         "deepseek-ai/DeepInfer": {
-          "forks": 3525,
+          "forks": 3526,
           "pushed_at": "2026-12-16T04:18:04Z",
-          "stars": 28152
+          "stars": 28153
         },
         "deepseek-ai/DeepJIT": {
           "forks": 98,
           "pushed_at": "2026-12-18T15:26:43Z",
-          "stars": 499
+          "stars": 500
         },
         "deepseek-ai/DeepSelect": {
           "forks": 95,
@@ -4044,19 +4044,19 @@
           "stars": 2127
         },
         "deepseek-ai/awesome-deepseek-integration": {
-          "forks": 4410,
+          "forks": 4409,
           "pushed_at": "2026-11-13T10:31:30Z",
-          "stars": 40216
+          "stars": 40218
         },
         "deepseek-ai/chat-demo": {
-          "forks": 1441,
+          "forks": 1442,
           "pushed_at": "2026-11-24T11:20:28Z",
-          "stars": 5846
+          "stars": 5844
         },
         "deepseek-ai/deepseek-harness": {
-          "forks": 37427,
+          "forks": 37443,
           "pushed_at": "2026-12-17T11:51:47Z",
-          "stars": 297320
+          "stars": 297435
         },
         "deepseek-ai/deepseek-recipe": {
           "forks": 499,
@@ -4069,9 +4069,9 @@
           "stars": 251
         },
         "deepseek-ai/dsh-superagent-prototype": {
-          "forks": 3260,
+          "forks": 3264,
           "pushed_at": "2026-11-03T09:29:14Z",
-          "stars": 25605
+          "stars": 25610
         }
       }
     }
