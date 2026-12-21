@@ -4159,6 +4159,91 @@
           "stars": 25622
         }
       }
+    },
+    {
+      "date": "2026-12-21",
+      "repos": {
+        "deepseek-ai/3FS": {
+          "forks": 1241,
+          "pushed_at": "2026-12-19T13:58:53Z",
+          "stars": 11275
+        },
+        "deepseek-ai/DeepEP": {
+          "forks": 1586,
+          "pushed_at": "2026-12-14T05:49:25Z",
+          "stars": 10537
+        },
+        "deepseek-ai/DeepEP-Ascend": {
+          "forks": 90,
+          "pushed_at": "2026-11-27T09:01:56Z",
+          "stars": 385
+        },
+        "deepseek-ai/DeepGEMM": {
+          "forks": 1614,
+          "pushed_at": "2026-11-26T09:25:25Z",
+          "stars": 9290
+        },
+        "deepseek-ai/DeepGEMM-Ascend": {
+          "forks": 142,
+          "pushed_at": "2026-11-26T08:38:54Z",
+          "stars": 692
+        },
+        "deepseek-ai/DeepInfer": {
+          "forks": 3532,
+          "pushed_at": "2026-12-16T04:18:04Z",
+          "stars": 28180
+        },
+        "deepseek-ai/DeepJIT": {
+          "forks": 98,
+          "pushed_at": "2026-12-21T03:56:14Z",
+          "stars": 503
+        },
+        "deepseek-ai/DeepSelect": {
+          "forks": 96,
+          "pushed_at": "2026-11-26T09:37:59Z",
+          "stars": 575
+        },
+        "deepseek-ai/FlashMLA": {
+          "forks": 1319,
+          "pushed_at": "2026-12-02T08:27:58Z",
+          "stars": 13379
+        },
+        "deepseek-ai/TileKernels": {
+          "forks": 255,
+          "pushed_at": "2026-11-27T09:19:50Z",
+          "stars": 2129
+        },
+        "deepseek-ai/awesome-deepseek-integration": {
+          "forks": 4410,
+          "pushed_at": "2026-11-13T10:31:30Z",
+          "stars": 40227
+        },
+        "deepseek-ai/chat-demo": {
+          "forks": 1448,
+          "pushed_at": "2026-11-24T11:20:28Z",
+          "stars": 5858
+        },
+        "deepseek-ai/deepseek-harness": {
+          "forks": 37564,
+          "pushed_at": "2026-12-17T11:51:47Z",
+          "stars": 298051
+        },
+        "deepseek-ai/deepseek-recipe": {
+          "forks": 502,
+          "pushed_at": "2026-10-19T17:51:18Z",
+          "stars": 3049
+        },
+        "deepseek-ai/dsh-libreoffice-kit": {
+          "forks": 34,
+          "pushed_at": "2026-12-01T06:44:31Z",
+          "stars": 253
+        },
+        "deepseek-ai/dsh-superagent-prototype": {
+          "forks": 3271,
+          "pushed_at": "2026-11-03T09:29:14Z",
+          "stars": 25645
+        }
+      }
     }
   ]
 }
